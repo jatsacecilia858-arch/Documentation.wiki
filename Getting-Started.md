@@ -1,6 +1,6 @@
-Diagramme de flux
+# Diagramme de flux
 
-# un diagrame de flux (flowchart) est une représentation graphique d'un processus montrant les etapes et les décisions sous forme de blocs reliés par les flèches
+< un diagrame de flux (flowchart) est une représentation graphique d'un processus montrant les etapes et les décisions sous forme de blocs reliés par les flèches >
 
 ```mermaid
 graph TD
